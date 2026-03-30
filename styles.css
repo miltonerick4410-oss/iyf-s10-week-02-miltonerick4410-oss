@@ -52,7 +52,7 @@ footer {
   padding: 15px;
   background: #333;
   color: white;
-  margin-top: 50px;
+  margin-top: 70px;
 }
 
 @media (min-width: 768px) {
@@ -64,4 +64,33 @@ footer {
   .project-card {
     flex: 1;
   }
+}
+
+.contact {
+  padding: 30px 20px;
+  background: #fff;
+  text-align: center;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  margin: auto;
+}
+
+.contact input,
+.contact textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.contact button {
+  padding: 10px;
+  background: #333;
+  color: white;
+  border: none;
+  cursor: pointer;
 }
